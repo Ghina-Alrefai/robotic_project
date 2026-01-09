@@ -1,0 +1,332 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+DirectionalLight {
+  direction 1 1 1
+  intensity 2.5
+}
+Viewpoint {
+  orientation 0.3021080169641561 -0.31329763838271085 -0.9003195743011485 4.6438063460817425
+  position 0.10981593448808032 -2.44507431165241 1.5977918833680522
+}
+Background {
+  skyColor [
+    1 1 1
+  ]
+}
+DirectionalLight {
+  direction -1 -1 -1
+}
+RectangleArena {
+  floorSize 2 2
+  floorAppearance Appearance {
+    material Material {
+      diffuseColor 0.9 0.9 0.9
+    }
+  }
+}
+Solid {
+  translation -0.75 0.75 0.001
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 0 0
+        }
+      }
+      geometry Box {
+        size 0.3 0.4 0.002
+      }
+    }
+  ]
+  name "FLOOR_RED"
+}
+Solid {
+  translation -0.26 0.78 0.001
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 1 0
+        }
+      }
+      geometry Box {
+        size 0.3 0.4 0.002
+      }
+    }
+  ]
+  name "FLOOR_YELLOW"
+}
+Solid {
+  translation 0.25 0.8 0.001
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 1 0
+        }
+      }
+      geometry Box {
+        size 0.3 0.4 0.002
+      }
+    }
+  ]
+  name "FLOOR_GREEN"
+}
+Solid {
+  translation 0.76 0.79 0.001
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 1
+        }
+      }
+      geometry Box {
+        size 0.3 0.4 0.002
+      }
+    }
+  ]
+  name "FLOOR_BLUE"
+}
+Solid {
+  translation 0.5000000000008121 -0.19999999999918786 0.04999106352178651
+  rotation 0.13081370089700659 0.28841495052996474 -0.9485275915693894 2.6014751643662576e-16
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 0 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "CUBE_RED"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density -1
+    mass 0.02
+  }
+  linearVelocity 1.2255023686573453e-17 4.8986045792861193e-17 8.504151304972724e-06
+  angularVelocity -2.0816681711721677e-15 4.163336342344334e-16 -1.7049179785140253e-16
+}
+Solid {
+  translation -0.1999999999991878 0.6000000000008122 0.04999106352178651
+  rotation -0.25105417276094283 -0.09476548626533422 0.9633230532652135 2.95189162037201e-16
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 1 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "CUBE_YELLOW"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density -1
+    mass 0.02
+  }
+  linearVelocity 1.9566893192088024e-17 -1.5161271480793638e-17 8.504151304998121e-06
+  angularVelocity -4.1633363423443405e-16 4.163336342344341e-16 -1.1269004383703276e-16
+}
+Solid {
+  translation 0.18130732291520268 0.5669991300850568 0.049991063521786505
+  rotation -4.3219365565359065e-16 3.3893437570694477e-15 1 0.019254870836129676
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 1 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "CUBE_GREEN"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density -1
+    mass 0.02
+  }
+  linearVelocity -1.7204655627450452e-17 5.683207841440634e-18 8.504151304990586e-06
+  angularVelocity 4.163336342344347e-16 8.326672684688679e-16 -1.0289060283093575e-16
+}
+Solid {
+  translation 0.8440608621980096 0.3402306100932018 0.049991063521786505
+  rotation 5.655914521609002e-16 8.665643114352825e-16 -1 0.14888112992457542
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 1
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "CUBE_BLUE"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density -1
+    mass 0.02
+  }
+  linearVelocity -2.8568339750465477e-17 4.5648007820533046e-17 8.504151305036842e-06
+  angularVelocity -6.245004513516513e-16 4.163336342344347e-16 3.4800773884760805e-16
+}
+Solid {
+  translation -0.8 0 0.002
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 0
+        }
+      }
+      geometry Box {
+        size 0.03 1.2 0.002
+      }
+    }
+  ]
+  name "LINE_R1_VERTICAL"
+}
+Solid {
+  translation -0.3 0.45 0.002
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 0
+        }
+      }
+      geometry Box {
+        size 0.03 0.3 0.002
+      }
+    }
+  ]
+  name "LINE_R1_VERTICAL_1"
+}
+Solid {
+  translation 0.3 0.45 0.002
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 0
+        }
+      }
+      geometry Box {
+        size 0.03 0.3 0.002
+      }
+    }
+  ]
+  name "LINE_R1_VERTICAL_2"
+}
+Solid {
+  translation 0.8 -0.1 0.002
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 0
+        }
+      }
+      geometry Box {
+        size 0.03 1.4 0.002
+      }
+    }
+  ]
+  name "LINE_R2_VERTICAL"
+}
+Solid {
+  translation 0 0.3 0.002
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 0
+        }
+      }
+      geometry Box {
+        size 1.6 0.03 0.002
+      }
+    }
+  ]
+  name "LINE_R2_HORIZONTAL"
+}
+Solid {
+  translation 0 -0.6 0.002
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 0
+        }
+      }
+      geometry Box {
+        size 1 0.03 0.002
+      }
+    }
+  ]
+  name "LINE_R2_HORIZONTAL_1"
+}
+E-puck {
+  hidden position_0_0 269.34794630731295
+  hidden position_0_1 662.3042757602836
+  hidden linearVelocity_0 -0.000629179448016009 0.00011417659109387988 6.563468113228381e-05
+  hidden angularVelocity_0 0.0024937620741202846 -0.0018099818795679454 0.02088593294180819
+  hidden rotation_1 0 0.9999999999999999 0 5.454163405770321
+  hidden linearVelocity_1 1.007378502662561e-06 -1.9521998174276224e-05 -1.4183264045630742e-05
+  hidden angularVelocity_1 0.002493839097057094 -0.0018100564757870057 0.020885935076807773
+  hidden rotation_2 0 -1 0 3.713366800752522
+  hidden linearVelocity_2 -0.0019786200374364744 0.0007840867164459553 -0.00012659575639202284
+  hidden angularVelocity_2 -3.8955853599183143 -4.925477271720644 0.06107966734559108
+  translation 0.7949582109808314 0.8440187230721609 -0.00011057558522902487
+  rotation -0.00034668109885361913 -0.0010165967478700624 -0.9999994231714676 -2.4732659784333646
+  controller "robot_controller"
+  groundSensorsSlot [
+    Camera {
+      translation 0 0 0.01
+      rotation 0.7071067811865475 -0.7071067811865475 0 -1.7016996938995748
+      name "under_camera"
+      fieldOfView 0.09
+      width 9
+      height 9
+    }
+    Camera {
+      translation 0.03 0 0.02
+      rotation 1 0 0 0
+      name "cameraa"
+      fieldOfView 0.2
+    }
+    DistanceSensor {
+      translation 0 0 0.008
+      rotation 0 1 0 1.57
+      name "ground_sensor"
+      type "infra-red"
+    }
+  ]
+}
